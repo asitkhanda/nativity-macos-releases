@@ -1,6 +1,6 @@
 # Nativity for Mac, releases
 
-Notarized DMGs of [Nativity](https://nativity.asit.space) for the Mac (macOS 26 or later, Apple Silicon). This repository holds only the downloads.
+Notarized DMGs of [Nativity](https://github.com/asitkhanda/nativity-macos) for the Mac (macOS 26 or later, Apple Silicon). This repository holds only the downloads.
 
 Install with Homebrew:
 
